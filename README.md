@@ -72,7 +72,7 @@ $$
 $$
 \begin{aligned}
 \varepsilon_N&=N^{-\beta}, & 0<\beta&<\frac{1}{d+1},\\
-r(\beta)&=\min\left\{\frac{\beta}{2},\frac{1-(d+1)\beta}{2}\right\}.
+r(\beta)&=\min(\{\frac{\beta}{2},\frac{1-(d+1)\beta}{2})\}.
 \end{aligned}
 $$
 
